@@ -1,10 +1,24 @@
 # Indra Engine（因陀罗网引擎）
 
-A deterministic, model-free way to find **which sentence of a sutra a commentary is explaining**, by treating the canon like a genome: closed, fixed, ordered text in which relationships show up as repeated passages.
+**AI for Real Life.**
 
-确定性、零模型地找出"某段注疏在讲经文的哪一句"。把大藏经当作基因组：封闭、不变、有序，关系靠"同一段文字在别处重现"来揭示。
+## Why: make classical texts easier to explore
 
-Built by **Lunar Society Labs** (research department of Lunar Society Technologies) for the 以经注经 reading site [zelizuli.com](https://zelizuli.com). Licensed **AGPL-3.0**.
+Readers should be able to follow a commentary back to the passage it explains, without losing the original words or their context. We build tools that make this connection easier to find and verify.
+
+让经典更容易阅读与理解，也让每一处引证都能回到原文核对。
+
+## How: research grounded in the text
+
+We develop deterministic text algorithms that treat the canon like a genome: closed, fixed, ordered text in which relationships can be investigated through repeated passages. The method connects research with a concrete reading problem; it does not generate scripture or substitute an unsupported interpretation for a source.
+
+以“述而不作、以经注经、字字有据”为方法，通过可复核的文本匹配与关联，帮助读者找到注疏所对应的经文。
+
+## What: Indra Engine
+
+A deterministic, model-free engine for finding **which sentence of a sutra a commentary is explaining**. It supports the 以经注经 reading experience at [zelizuli.com](https://zelizuli.com).
+
+Built by **[Lunar Society Labs](https://www.lunarsocietylabs.com/)**, the research and product development home of **Lunar Society**. **Research AI for Real Life.** This public engine retains its **AGPL-3.0** license; the algorithm and evaluation details below describe its actual capabilities.
 
 ## What it does
 
